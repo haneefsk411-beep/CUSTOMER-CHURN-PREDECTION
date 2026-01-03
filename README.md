@@ -2,7 +2,7 @@
 📌 Project Overview
 
 Customer churn prediction is a critical task for businesses aiming to retain customers and reduce revenue loss.
-This project uses machine learning classification algorithms to predict whether a customer is likely to churn (leave the service) based on historical business and behavioral data.
+This project uses machine learning classification algorithms to predict whether a customer is likely to churn (leave the  service) based on historical business and behavioral data.
 
 Multiple models are trained, compared, and evaluated to identify the best-performing approach.
 
